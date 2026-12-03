@@ -1,6 +1,13 @@
 {
   "advisories": [
     {
+      "ghsa_id": "GHSA-xv7p-c2jx-4fj7",
+      "summary": "Cross-Site Scripting (XSS) via AngularJS Double Compilation in @angular/upgrade's downgradeComponent() (Incomplete fix for GHSA-ffj9-42qx-f38h)",
+      "html_url": "https://github.com/angular/angular/security/advisories/GHSA-xv7p-c2jx-4fj7",
+      "published_at": "2026-12-03T15:17:14Z",
+      "severity": "medium"
+    },
+    {
       "ghsa_id": "GHSA-ffj9-42qx-f38h",
       "summary": "Cross-Site Scripting (XSS) via AngularJS Double Compilation in @angular/upgrade's downgradeComponent()",
       "html_url": "https://github.com/angular/angular/security/advisories/GHSA-ffj9-42qx-f38h",
@@ -202,14 +209,7 @@
       "html_url": "https://github.com/angular/angular/security/advisories/GHSA-gv2q-mqqv-365m",
       "published_at": "2026-05-28T17:02:54Z",
       "severity": "medium"
-    },
-    {
-      "ghsa_id": "GHSA-p3vc-36g9-x9gr",
-      "summary": "Denial of Service (DoS) via OOM in Number Formatting (digitsInfo)",
-      "html_url": "https://github.com/angular/angular/security/advisories/GHSA-p3vc-36g9-x9gr",
-      "published_at": "2026-05-28T17:04:13Z",
-      "severity": "high"
     }
   ],
-  "lastChecked": "2026-11-09T21:26:22.264Z"
+  "lastChecked": "2026-12-03T22:07:45.014Z"
 }
