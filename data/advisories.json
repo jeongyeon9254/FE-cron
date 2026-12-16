@@ -1,6 +1,13 @@
 {
   "advisories": [
     {
+      "ghsa_id": "GHSA-2frp-8q8f-mmw7",
+      "summary": "zone.js: Shared Microtask Queue Causes Cross-Request AsyncLocalStorage Context Leakage in Node.js SSR",
+      "html_url": "https://github.com/angular/angular/security/advisories/GHSA-2frp-8q8f-mmw7",
+      "published_at": "2026-12-16T09:12:22Z",
+      "severity": "medium"
+    },
+    {
       "ghsa_id": "GHSA-xv7p-c2jx-4fj7",
       "summary": "Cross-Site Scripting (XSS) via AngularJS Double Compilation in @angular/upgrade's downgradeComponent() (Incomplete fix for GHSA-ffj9-42qx-f38h)",
       "html_url": "https://github.com/angular/angular/security/advisories/GHSA-xv7p-c2jx-4fj7",
@@ -202,14 +209,7 @@
       "html_url": "https://github.com/angular/angular/security/advisories/GHSA-692r-grfm-v8x7",
       "published_at": "2026-05-28T17:03:43Z",
       "severity": "medium"
-    },
-    {
-      "ghsa_id": "GHSA-gv2q-mqqv-365m",
-      "summary": "Request Redirect Policy Bypass in Angular Service Worker",
-      "html_url": "https://github.com/angular/angular/security/advisories/GHSA-gv2q-mqqv-365m",
-      "published_at": "2026-05-28T17:02:54Z",
-      "severity": "medium"
     }
   ],
-  "lastChecked": "2026-12-03T22:07:45.014Z"
+  "lastChecked": "2026-12-16T20:17:06.596Z"
 }
