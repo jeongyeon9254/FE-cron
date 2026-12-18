@@ -8,6 +8,20 @@
       "severity": "medium"
     },
     {
+      "ghsa_id": "GHSA-c5gg-3qwv-2g5v",
+      "summary": "Angular: SSR XSS via Split Text Nodes and Unterminated Comments in Fallback Raw-Content Elements",
+      "html_url": "https://github.com/angular/angular/security/advisories/GHSA-c5gg-3qwv-2g5v",
+      "published_at": "2026-12-18T06:43:30Z",
+      "severity": "high"
+    },
+    {
+      "ghsa_id": "GHSA-8w5q-8rmj-hq8m",
+      "summary": "Angular: SSR XSS via Unescaped Raw-Text Element Serialization Under `<svg>` and `<math>` Elements",
+      "html_url": "https://github.com/angular/angular/security/advisories/GHSA-8w5q-8rmj-hq8m",
+      "published_at": "2026-12-18T06:43:19Z",
+      "severity": "medium"
+    },
+    {
       "ghsa_id": "GHSA-xv7p-c2jx-4fj7",
       "summary": "Cross-Site Scripting (XSS) via AngularJS Double Compilation in @angular/upgrade's downgradeComponent() (Incomplete fix for GHSA-ffj9-42qx-f38h)",
       "html_url": "https://github.com/angular/angular/security/advisories/GHSA-xv7p-c2jx-4fj7",
@@ -195,21 +209,7 @@
       "html_url": "https://github.com/angular/angular/security/advisories/GHSA-q94j-3wj3-4xcm",
       "published_at": "2026-05-28T17:37:25Z",
       "severity": "high"
-    },
-    {
-      "ghsa_id": "GHSA-xrxm-cp7j-8xf6",
-      "summary": "URL Parser Differential in @angular/platform-server leading to SSRF Allowlist Bypass",
-      "html_url": "https://github.com/angular/angular/security/advisories/GHSA-xrxm-cp7j-8xf6",
-      "published_at": "2026-05-28T17:02:37Z",
-      "severity": "high"
-    },
-    {
-      "ghsa_id": "GHSA-692r-grfm-v8x7",
-      "summary": "Dynamic Component Instantiation Mounting Protection Bypass (XSS)",
-      "html_url": "https://github.com/angular/angular/security/advisories/GHSA-692r-grfm-v8x7",
-      "published_at": "2026-05-28T17:03:43Z",
-      "severity": "medium"
     }
   ],
-  "lastChecked": "2026-12-16T20:17:06.596Z"
+  "lastChecked": "2026-12-18T16:46:24.464Z"
 }
